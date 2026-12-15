@@ -32,7 +32,7 @@ The social network for builders. Show what you're building, see what others ship
 
 ## More open source
 
-* 🌐 **[layer0](https://github.com/amajorai/layer0)** <a href="https://github.com/amajorai/layer0/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/layer0.svg?variant=secondary&size=sm" alt="layer0 stars" align="absmiddle"></a> - self-hosted AI memory and RAG layer with local LLM support
+* 🌐 **[layer0](https://github.com/amajorai/layer0)** <a href="https://github.com/amajorai/layer0/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/layer0.svg?variant=secondary&size=sm" alt="layer0 stars" height="18" align="absmiddle"></a> - self-hosted AI memory and RAG layer with local LLM support
 * 👻 **[ghost](https://github.com/ryuhq/ghost)** - desktop automation MCP server that gives AI agents eyes and hands
 * 🌑 **[shadow](https://github.com/ryuhq/shadow)** - on-device screen, audio and input capture with search for AI agents
 * 📣 **[outpost](https://github.com/amajorai/outpost)** - desktop social media command center for creators
@@ -44,9 +44,9 @@ The social network for builders. Show what you're building, see what others ship
 ## Agent skills
 
 * 🌼 **[amajor.md](https://github.com/amajorai/amajor.md)** - one install for every A Major skill
-* 🚢 **[ship.md](https://github.com/amajorai/ship.md)** <a href="https://github.com/amajorai/ship.md/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/ship.md.svg?variant=secondary&size=sm" alt="ship.md stars" align="absmiddle"></a> - a thin, structured workflow for shipping features with Claude Code
-* 📋 **[spec.md](https://github.com/amajorai/spec.md)** <a href="https://github.com/amajorai/spec.md/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/spec.md.svg?variant=secondary&size=sm" alt="spec.md stars" align="absmiddle"></a> - break any task into atomic, agent-ready GitHub issues
-* ⚡ **[skills](https://github.com/amajorai/skills)** <a href="https://github.com/amajorai/skills/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/skills.svg?variant=secondary&size=sm" alt="skills stars" align="absmiddle"></a> - small, lean skills for the things people skip when shipping apps
+* 🚢 **[ship.md](https://github.com/amajorai/ship.md)** <a href="https://github.com/amajorai/ship.md/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/ship.md.svg?variant=secondary&size=sm" alt="ship.md stars" height="18" align="absmiddle"></a> - a thin, structured workflow for shipping features with Claude Code
+* 📋 **[spec.md](https://github.com/amajorai/spec.md)** <a href="https://github.com/amajorai/spec.md/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/spec.md.svg?variant=secondary&size=sm" alt="spec.md stars" height="18" align="absmiddle"></a> - break any task into atomic, agent-ready GitHub issues
+* ⚡ **[skills](https://github.com/amajorai/skills)** <a href="https://github.com/amajorai/skills/stargazers"><img src="https://shieldcn.dev/github/stars/amajorai/skills.svg?variant=secondary&size=sm" alt="skills stars" height="18" align="absmiddle"></a> - small, lean skills for the things people skip when shipping apps
 * 🖥️ **[vibe.md](https://github.com/amajorai/vibe.md)** - spin up a 24/7 dev and deploy server in one pass
 * 🎉 **[party.md](https://github.com/amajorai/party.md)** - ship GitHub issues from your project board, around the clock
 * 🎬 **[replay.md](https://github.com/amajorai/replay.md)** - record and share video proof of your running app
